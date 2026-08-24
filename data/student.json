@@ -1,0 +1,68 @@
+[
+  {
+    "StudentId": 1,
+    "Name": "Mohit Sharma",
+    "Age": 28,
+    "Gender": "M",
+    "MobileNo": "9971017485",
+    "Courses": [
+      "Python",
+      "SQL",
+      "POWERBI"
+    ],
+    "Timestamp": "2026-08-23T23:18:14.393260"
+  },
+  {
+    "StudentId": 2,
+    "Name": "Ankit Bhatt",
+    "Age": 22,
+    "Gender": "M",
+    "MobileNo": "9876543210",
+    "Courses": [
+      "HTML",
+      "CSS",
+      "SQL"
+    ],
+    "Timestamp": "2026-08-24T19:59:47.037866"
+  },
+  {
+    "StudentId": 3,
+    "Name": "Gulshan Kumar Sharma",
+    "Age": 25,
+    "Gender": "M",
+    "MobileNo": "8076902834",
+    "Courses": [
+      "Python",
+      "HTML",
+      "SQL",
+      "POWERBI"
+    ],
+    "Timestamp": "2026-08-24T20:01:58.966732"
+  },
+  {
+    "StudentId": 4,
+    "Name": "Anju Arya",
+    "Age": 28,
+    "Gender": "F",
+    "MobileNo": "8447030148",
+    "Courses": [
+      "Python",
+      "HTML",
+      "CSS",
+      "SQL",
+      "POWERBI"
+    ],
+    "Timestamp": "2026-08-24T20:02:24.638062"
+  },
+  {
+    "StudentId": 5,
+    "Name": "Mehar Arya Sharma",
+    "Age": 8,
+    "Gender": "F",
+    "MobileNo": "9865745680",
+    "Courses": [
+      "Python"
+    ],
+    "Timestamp": "2026-08-24T20:03:37.630740"
+  }
+]
